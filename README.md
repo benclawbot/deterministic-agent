@@ -1,5 +1,8 @@
 # deterministic-agent
 
+![Deterministic Agent · Project House](assets/project-house-hero.svg)
+
+
 Deterministic guardrails for AI coding agents. Move checks from *after*
 (reviews, tests) to *before* (schemas, gates) and *during* (law lints,
 replay).
