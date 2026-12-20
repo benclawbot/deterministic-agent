@@ -1,6 +1,6 @@
 # deterministic-agent
 
-![Deterministic Agent · Project House](assets/project-house-hero.svg)
+![Deterministic Agent · Project House](assets/project-house-hero.webp)
 
 
 Deterministic guardrails for AI coding agents. Move checks from *after*
